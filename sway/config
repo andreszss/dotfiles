@@ -3,12 +3,11 @@ set $mod Mod4
 default_border none
 default_floating_border none
 gaps inner 6
-gaps outer 2
 floating_modifier $mod normal
 
 bindsym $mod+Return exec foot
 bindsym $mod+q kill
-bindsym $mod+d exec wmenu-run -f "CaskaydiaCove NFM 12" -N 100b1a -n c3c2c5 -M 100b1a -m 60447e -S 60447e -s 100b1a
+bindsym $mod+d exec wmenu-run -f "Sony Fixed 14" -N 0d0606 -n c2c0c0 -M 0d0606 -m a89b9d -S a89b9d -s 0d0606
 bindsym $mod+s exec scr full
 bindsym $mod+Shift+s exec scr geometry
 bindsym $mod+Shift+r reload

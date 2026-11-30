@@ -1,9 +1,9 @@
-background-color=#100b1a
+font=Sony Fixed 14
+background-color=#0d0606
 text-color=#ffffff
 border-color=#ffffff
 border-size=2
 border-radius=0
-font=monospace 10
 height=100
 width=300
 margin=10

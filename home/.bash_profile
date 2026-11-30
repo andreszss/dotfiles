@@ -1,4 +1,4 @@
-export CFLAGS="-O3 -march=native -pipe"
+export CFLAGS="-Os -march=znver3 -mtune=znver3 -pipe -ftree-vectorize -fomit-frame-pointer -fno-plt -ffunction-sections -fdata-sections"
 export CXXFLAGS="$CFLAGS"
 export MAKEFLAGS="-j8"
 export PATH="$PATH:$HOME/bin"
