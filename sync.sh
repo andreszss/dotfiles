@@ -29,7 +29,7 @@ link() {
 	cp ~/.bashrc ./home
 	cp ~/.bash_logout ./home
 	cp ~/.bash_profile ./home
-    cp ~/.local/share/icons/plan9/* ./plan9
+    cp -r ~/.local/share/icons/plan9/* ./plan9
 }
 
 install() {
