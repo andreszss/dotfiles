@@ -29,18 +29,22 @@ link() {
 	cp ~/.bashrc ./home
 	cp ~/.bash_logout ./home
 	cp ~/.bash_profile ./home
+    cp ~/.local/share/icons/plan9/* ./plan9
 }
 
 install() {
+    log dependencies: sway, vim, foot, mako, bash, swaybg, wmenu
 	mkdir -p ~/imagenes/wallpaper
 	mkdir -p ~/.config/sway
 	mkdir -p ~/.config/foot
 	mkdir -p ~/.config/mako
+    mkdir -p ~/.local/share/icons/plan9
 	cp ./vim/.vimrc ~/.vimrc
 	cp ./wallpapers/* ~/imagenes/wallpapers
 	cp ./sway/config ~/.config/sway/config
 	cp ./foot/foot.ini ~/.config/foot/foot.ini
 	cp ./mako/ini ~/.config/mako/ini
+    cp ./plan9/* ~/.local/share/icons/plan9
 }
 
 

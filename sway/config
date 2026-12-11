@@ -7,7 +7,7 @@ floating_modifier $mod normal
 
 bindsym $mod+Return exec foot
 bindsym $mod+q kill
-bindsym $mod+d exec wmenu-run -f "Sony Fixed 14" -N 0d0606 -n c2c0c0 -M 0d0606 -m a89b9d -S a89b9d -s 0d0606
+bindsym $mod+d exec wmenu-run -f "Sony Fixed 14" -N 15311b -n c4cbc6 -M 15311b -m 598f70 -S 598f70 -s 15311b
 bindsym $mod+s exec scr full
 bindsym $mod+Shift+s exec scr geometry
 bindsym $mod+Shift+r reload
@@ -40,6 +40,9 @@ input type:keyboard {
     xkb_layout "latam"
 }
 
+
+
 exec mako -c ~/.config/mako/ini
 exec_always swaybg -m fill -i ~/imagenes/otros/wallpaper.png
+seat seat0 xcursor_theme plan9 24
 output eDP-1 mode --custom 1920x1080@68Hz
