@@ -44,7 +44,7 @@ install() {
 	cp ./sway/config ~/.config/sway/config
 	cp ./foot/foot.ini ~/.config/foot/foot.ini
 	cp ./mako/ini ~/.config/mako/ini
-    cp ./plan9/* ~/.local/share/icons/plan9
+    cp -r ./plan9/* ~/.local/share/icons/plan9
 }
 
 
