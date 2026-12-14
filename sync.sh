@@ -25,7 +25,7 @@ link() {
 	cp ~/.vimrc ./vim/.vimrc 
 	cp ~/.config/sway/config ./sway
 	cp ~/.config/foot/foot.ini ./foot
-	cp ~/.config/mako/ini ./mako
+	cp ~/.config/mako/config ./mako
 	cp ~/.bashrc ./home
 	cp ~/.bash_logout ./home
 	cp ~/.bash_profile ./home
@@ -42,7 +42,7 @@ install() {
 	cp ./wallpapers/* ~/imagenes/wallpapers
 	cp ./sway/config ~/.config/sway/config
 	cp ./foot/foot.ini ~/.config/foot/foot.ini
-	cp ./mako/ini ~/.config/mako/ini
+	cp ./mako/config ~/.config/mako/config
 }
 
 
