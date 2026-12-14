@@ -29,7 +29,6 @@ link() {
 	cp ~/.bashrc ./home
 	cp ~/.bash_logout ./home
 	cp ~/.bash_profile ./home
-    cp -r ~/.local/share/icons/plan9/* ./plan9
 }
 
 install() {
@@ -44,7 +43,6 @@ install() {
 	cp ./sway/config ~/.config/sway/config
 	cp ./foot/foot.ini ~/.config/foot/foot.ini
 	cp ./mako/ini ~/.config/mako/ini
-    cp -r ./plan9/* ~/.local/share/icons/plan9
 }
 
 

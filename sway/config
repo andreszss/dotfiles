@@ -40,9 +40,5 @@ input type:keyboard {
     xkb_layout "latam"
 }
 
-
-
-exec mako -c ~/.config/mako/ini
 exec_always swaybg -m fill -i ~/imagenes/otros/wallpaper.png
-seat seat0 xcursor_theme plan9 24
 output eDP-1 mode --custom 1920x1080@68Hz
