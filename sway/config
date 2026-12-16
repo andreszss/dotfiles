@@ -7,7 +7,7 @@ floating_modifier $mod normal
 
 bindsym $mod+Return exec foot
 bindsym $mod+q kill
-bindsym $mod+d exec wmenu-run -f "Sony Fixed 14" -N 0c0c1b -n c2c2c6 -M 0c0c1b -m 62698c -S 62698c -s 0c0c1b
+bindsym $mod+d exec wmenu-run -f "Sony Fixed 14" -N 3e231a -n cec8c5 -M 3e231a -m 93bbca -S 93bbca -s 3e231a
 bindsym $mod+s exec scr full
 bindsym $mod+Shift+s exec scr geometry
 bindsym $mod+Shift+r reload
