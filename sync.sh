@@ -29,6 +29,7 @@ link() {
 	cp ~/.bashrc ./home
 	cp ~/.bash_logout ./home
 	cp ~/.bash_profile ./home
+    cp ~/.cache/current-palette ./palette/current-palette
 }
 
 install() {
@@ -43,6 +44,10 @@ install() {
 	cp ./sway/config ~/.config/sway/config
 	cp ./foot/foot.ini ~/.config/foot/foot.ini
 	cp ./mako/config ~/.config/mako/config
+    cp ./home/.bashrc ~/.bashrc
+    cp ./home/.bash_logout ~/.bash_logout
+    cp ./home/.bash_profile ~/.bash_profile
+    cp ./palette/current-palette ~/.cache/current-palette
 }
 
 
